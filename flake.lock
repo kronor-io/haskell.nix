@@ -20,11 +20,11 @@
     "hackage": {
       "flake": false,
       "locked": {
-        "lastModified": 1796430307,
-        "narHash": "sha256-BcBDI5ixdDxbnA9AXT1g+zviYq4BXHf6dqPEtt1wrvU=",
+        "lastModified": 1796516759,
+        "narHash": "sha256-rOQUA20SNivTDv3U5AWjz863RSW0q9asp1LB1qAdUIA=",
         "owner": "kronor-io",
         "repo": "hackage.nix",
-        "rev": "a1c8113b9c50728d1d5adf9da7e388444de2d08d",
+        "rev": "8ffe9462e263e41af3d13fd7e2a0bc31cc08e0df",
         "type": "github"
       },
       "original": {
